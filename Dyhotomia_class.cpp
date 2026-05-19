@@ -13,7 +13,7 @@ static double func(double x)
 }
 
 
-// КЛАС ДИХОТОМІЇ — реалізація
+// КЛАС ДИХОТОМІЇ
 Dyhotomia_class::Dyhotomia_class()
 {
     a   = 0.0;
@@ -103,8 +103,7 @@ double Newton_class::f(double x)
     return func(x);
 }
 
-// Числова похідна методом скінченних різниць:
-//   f'(x) ≈ ( f(x + Δx) - f(x) ) / Δx
+// Числова похідна методом скінченних різниць: f'(x) ≈ ( f(x + Δx) - f(x) ) / Δx
 double Newton_class::df(double x)
 {
     double dx = eps / 10.0;
